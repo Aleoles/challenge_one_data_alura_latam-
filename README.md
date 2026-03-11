@@ -1,4 +1,4 @@
-# 🛒 Retail Insights: Analisis de venta de actv¿ivos
+# 🛒 Retail Insights: Analisis de venta de activos
 
 ## 📝 Contexto del Proyecto
 
